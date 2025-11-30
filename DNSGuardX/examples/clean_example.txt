@@ -1,0 +1,2 @@
+$ python dnsguardx.py google.com
+[✓] CLEAN: google.com

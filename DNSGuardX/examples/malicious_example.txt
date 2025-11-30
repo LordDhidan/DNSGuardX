@@ -1,0 +1,2 @@
+$ python dnsguardx.py habertjohnson.top
+[🚨] MALICIOUS DOMAIN BLOCKED: habertjohnson.top
